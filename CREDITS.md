@@ -22,6 +22,10 @@ The photographs below are used under the [Unsplash License](https://unsplash.com
 | `assets/images/medical-team.jpg` | [Unsplash photo 1516841273335](https://images.unsplash.com/photo-1516841273335-e39b37888115) |
 | `assets/images/hk-community.jpg` | [Unsplash photo 1593757949569](https://images.unsplash.com/photo-1593757949569-6306b0777da0) |
 
+## Supplied photographs
+
+`assets/images/taekwondo-class-stretching.jpg` was supplied for the taekwondo introduction on `courses.html`. It shows a class stretching in 精英跆拳道會 doboks.
+
 ## Logo
 
 The organisation logo (`assets/images/aphk-logo.webp`, `assets/images/aphk-mark.webp`, `assets/images/aphk-logo-reverse.webp` and `favicon.png`) was supplied by the Association of Public Health – Hong Kong for use on this website.
