@@ -2467,7 +2467,7 @@ strong {
 .course-feature__image {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 4 / 3.7;
+  aspect-ratio: 1800 / 1307;
   border-radius: 28px 28px 110px 28px;
   box-shadow: var(--shadow-md);
 }
