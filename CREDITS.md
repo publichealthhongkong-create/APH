@@ -26,6 +26,8 @@ The photographs below are used under the [Unsplash License](https://unsplash.com
 
 `assets/images/taekwondo-class-stretching.jpg` was supplied for the taekwondo introduction on `courses.html`. It shows a class stretching in 精英跆拳道會 doboks.
 
+`assets/images/open-door.jpg` was supplied for the counselling psychology section on `courses.html`. It shows an arched window-door with the letters OPEN stacked on the left pane.
+
 ## Logo
 
 The organisation logo (`assets/images/aphk-logo.webp`, `assets/images/aphk-mark.webp`, `assets/images/aphk-logo-reverse.webp` and `favicon.png`) was supplied by the Association of Public Health – Hong Kong for use on this website.
