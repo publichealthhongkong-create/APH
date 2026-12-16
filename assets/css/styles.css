@@ -4574,3 +4574,46 @@ strong {
     transform: none;
   }
 }
+
+/* Homepage counselling preview: OPEN photo is the main visual */
+.home-counselling {
+  padding-top: clamp(28px, 4vw, 48px);
+  padding-bottom: clamp(28px, 4vw, 56px);
+}
+.home-counselling__grid {
+  grid-template-columns: minmax(280px, 0.82fr) 1.18fr;
+  align-items: center;
+}
+.home-counselling__visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 18px 32px;
+}
+.home-counselling__portrait {
+  padding: 0;
+  width: 100%;
+}
+.home-counselling__portrait img {
+  width: min(100%, 460px);
+  height: auto;
+  display: block;
+  margin-inline: auto;
+  object-fit: contain;
+  border-radius: 22px;
+}
+@media (max-width: 900px) {
+  .home-counselling__grid {
+    grid-template-columns: 1fr;
+  }
+  .home-counselling__visual {
+    order: 1;
+    padding: 22px 22px 6px;
+  }
+  .home-counselling .counselling-band__content {
+    order: 2;
+  }
+  .home-counselling__portrait img {
+    width: min(100%, 420px);
+  }
+}
