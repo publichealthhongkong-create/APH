@@ -8,19 +8,25 @@ The photographs below are used under the [Unsplash License](https://unsplash.com
 | --- | --- |
 | `assets/images/hero-care.jpg` | [Unsplash photo 1632054226038](https://images.unsplash.com/photo-1632054226038-ed6997bfce1f) |
 | `assets/images/education.jpg` | [Unsplash photo 1509062522246](https://images.unsplash.com/photo-1509062522246-3755977927d7) |
-| `assets/images/sport-kids.jpg` | [Unsplash photo 1525088068454](https://images.unsplash.com/photo-1525088068454-ff2c453e50e9) |
 | `assets/images/taekwondo-kids.jpg` | [Unsplash photo 1583668023935](https://images.unsplash.com/photo-1583668023935-b79e1c1af0a2) |
 | `assets/images/taekwondo-action.jpg` | [Unsplash photo 1529630218527](https://images.unsplash.com/photo-1529630218527-7df22fc2d4ee) |
-| `assets/images/elderly-care.jpg` | [Unsplash photo 1587556930720](https://images.unsplash.com/photo-1587556930720-58ec521056a5) |
 | `assets/images/startup.jpg` | [Unsplash photo 1531545514256](https://images.unsplash.com/photo-1531545514256-b1400bc00f31) |
-| `assets/images/volunteer-group.jpg` | [Unsplash photo 1511632765486](https://images.unsplash.com/photo-1511632765486-a01980e01a18) |
 | `assets/images/medical-aid.jpg` | [Unsplash photo 1576091160550](https://images.unsplash.com/photo-1576091160550-2173dba999ef) |
 | `assets/images/counselling.jpg` | [Unsplash photo 1573497620053](https://images.unsplash.com/photo-1573497620053-ea5300f94f21) |
 | `assets/images/tcm-herbs.jpg` | [Unsplash photo 1580913702955](https://images.unsplash.com/photo-1580913702955-6c3fcf6ddedc) |
 | `assets/images/handwashing.jpg` | [Unsplash photo 1584056866693](https://images.unsplash.com/photo-1584056866693-1f9d42e9feb6) |
-| `assets/images/vaccine.jpg` | [Unsplash photo 1584515979956](https://images.unsplash.com/photo-1584515979956-d9f6e5d09982) |
 | `assets/images/medical-team.jpg` | [Unsplash photo 1516841273335](https://images.unsplash.com/photo-1516841273335-e39b37888115) |
 | `assets/images/hk-community.jpg` | [Unsplash photo 1593757949569](https://images.unsplash.com/photo-1593757949569-6306b0777da0) |
+
+## Replacement photographs
+
+`assets/images/sport-kids.jpg` is ["2017 HK Community Cup Girls Community Cup"](https://commons.wikimedia.org/wiki/File:2017_HK_Community_Cup_Girls_Community_Cup.jpeg) by B612cess at Chinese Wikipedia, via Wikimedia Commons, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). The file is unmodified.
+
+`assets/images/elderly-care.jpg` is a photo by Clarence Chan on [Pexels](https://www.pexels.com/photo/elderly-man-exercising-in-hong-kong-outdoor-park-38875488/), under the [Pexels License](https://www.pexels.com/license/).
+
+`assets/images/volunteer-group.jpg` is ["Yi O Joeng Ma"](https://commons.wikimedia.org/wiki/File:Yi_O_Joeng_Ma.jpg) by C.T. Chu, via Wikimedia Commons, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). The file is unmodified.
+
+`assets/images/vaccine.jpg` is ["People queue outside Yuen Wo Road Sports Centre"](https://commons.wikimedia.org/wiki/File:People_queue_outside_Yuen_Wo_Road_Sports_Centre_20210226.jpg) by Wpcpey, via Wikimedia Commons, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). The file is unmodified.
 
 ## Supplied photographs
 
