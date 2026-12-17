@@ -28,6 +28,10 @@ The photographs below are used under the [Unsplash License](https://unsplash.com
 
 `assets/images/vaccine.jpg` is ["People queue outside Yuen Wo Road Sports Centre"](https://commons.wikimedia.org/wiki/File:People_queue_outside_Yuen_Wo_Road_Sports_Centre_20210226.jpg) by Wpcpey, via Wikimedia Commons, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). The file is unmodified.
 
+## Research photographs
+
+`assets/images/border-health-research.jpg` is ["Health quarantine at HK West Kowloon Station (20180923074053)"](https://commons.wikimedia.org/wiki/File:Health_quarantine_at_HK_West_Kowloon_Station_(20180923074053).jpg) by N509FZ, via Wikimedia Commons, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). The image was resized to 1800 × 1215 pixels and recompressed; it is otherwise unmodified. As a CC BY-SA work, this resized copy is shared under CC BY-SA 4.0.
+
 ## Supplied photographs
 
 `assets/images/taekwondo-class-stretching.jpg` was supplied for the taekwondo introduction on `courses.html`. It shows a class stretching in 精英跆拳道會 doboks.
