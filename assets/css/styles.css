@@ -4688,3 +4688,29 @@ strong {
     height: auto;
   }
 }
+
+/* Theme park family activity (support.html) */
+.theme-park-activity__grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.theme-park-activity__grid .program-card {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+}
+
+.theme-park-activity__grid .program-card__media {
+  height: auto;
+  min-height: 260px;
+}
+
+@media (max-width: 760px) {
+  .theme-park-activity__grid .program-card {
+    display: flex;
+  }
+
+  .theme-park-activity__grid .program-card__media {
+    height: 205px;
+    min-height: 0;
+  }
+}

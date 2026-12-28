@@ -49,3 +49,7 @@ The interface icons in `assets/icons.svg` are custom-drawn line icons for this p
 ## Type
 
 The site uses the reader’s system CJK sans-serif stack (PingFang HK / Noto Sans TC / Microsoft JhengHei) with no remote font dependency.
+
+## Activity photographs
+
+`assets/images/theme-park-family-activity.jpg` is ["HK 海洋公園 Ocean Park fish fountain n children April 2017 IX1 (2)"](https://commons.wikimedia.org/wiki/File:HK_%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92_Ocean_Park_fish_fountain_n_children_April_2017_IX1_(2).jpg) by SUZHBSCOA, via Wikimedia Commons, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). The file is unmodified. It shows children at a fountain in Ocean Park, Hong Kong, in April 2017, and is used as an illustration for the draft activity on `support.html`.
