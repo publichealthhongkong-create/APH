@@ -103,9 +103,13 @@
      Active navigation state
      ------------------------------------------------------------------ */
   const path = window.location.pathname.split("/").pop() || "index.html";
+  const isCounsellingPage = path.startsWith("counselling-psychologist");
   doc.querySelectorAll("[data-nav-link]").forEach((link) => {
-    const href = link.getAttribute("href");
-    if (href === path || (path === "" && href === "index.html")) {
+    const rawHref = link.getAttribute("href") || "";
+    const href = rawHref.split("#")[0];
+    const isCurrent = href === path || (href === "index.html" && path === "");
+    const isCounsellingLink = link.dataset.navGroup === "counselling" && isCounsellingPage;
+    if (isCurrent || isCounsellingLink) {
       link.classList.add("is-active");
       link.setAttribute("aria-current", "page");
     }
@@ -197,6 +201,55 @@
       faqItems.forEach((other) => {
         if (other !== item) other.open = false;
       });
+    });
+  });
+
+  /* ------------------------------------------------------------------
+     Share buttons (animal programme)
+     ------------------------------------------------------------------ */
+  const shareButtons = doc.querySelectorAll("[data-share]");
+  const shareStatus = doc.querySelector("[data-share-status]");
+
+  const setShareStatus = (message) => {
+    if (shareStatus) shareStatus.textContent = message;
+  };
+
+  shareButtons.forEach((button) => {
+    const label = button.querySelector("span");
+    const originalLabel = label ? label.textContent : "";
+    let resetTimer = null;
+
+    button.addEventListener("click", async () => {
+      const payload = {
+        title: doc.title,
+        text: doc.querySelector('meta[name="description"]')?.getAttribute("content") || "",
+        url: window.location.href,
+      };
+
+      try {
+        if (navigator.share) {
+          await navigator.share(payload);
+          setShareStatus("多謝你把牠們的故事分享出去。");
+          return;
+        }
+
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(payload.url);
+        } else {
+          window.prompt("請複製以下連結分享：", payload.url);
+        }
+
+        if (label) label.textContent = "已複製連結";
+        setShareStatus("連結已複製，可以貼到 WhatsApp 或社交平台。");
+        window.clearTimeout(resetTimer);
+        resetTimer = window.setTimeout(() => {
+          if (label) label.textContent = originalLabel;
+          setShareStatus("");
+        }, 3200);
+      } catch (error) {
+        if (error && error.name === "AbortError") return;
+        setShareStatus("未能自動分享，請直接複製網址列的連結。");
+      }
     });
   });
 

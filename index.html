@@ -4,23 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>香港公共健康協會 | 守護香港健康，締造共融未來</title>
-  <meta name="description" content="香港公共健康協會成立於 2019 年，是根據《稅務條例》第 88 條獲豁免繳稅的慈善機構。我們透過基層支援、社區運動、專業輔導及中醫轉介，守護每一個家庭的健康與尊嚴。">
-  <meta name="theme-color" content="#073647">
+  <meta name="description" content="香港公共健康協會成立於 2019 年，是根據《稅務條例》第 88 條獲豁免繳稅的慈善機構。我們透過基層支援、社區運動、專業輔導及中醫轉介，守護每一個家庭的健康與尊嚴，並與阿德收容所合作推動動物關懷。">
+  <meta name="theme-color" content="#123b35">
   <meta property="og:title" content="香港公共健康協會 | 守護香港健康，締造共融未來">
   <meta property="og:description" content="以專業與同理心，推動公共健康、社區教育，為弱勢社群及兒童提供全方位支援。">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.png" type="image/png">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/redesign.css">
+  <link rel="stylesheet" href="assets/css/charity.css?v=20261229b">
 </head>
 <body>
   <a class="skip-link" href="#main-content">跳至主要內容</a>
 
   <div class="topbar">
     <div class="container topbar__inner">
-      <p class="topbar__message"><span class="topbar__dot" aria-hidden="true"></span>2026 青年義工招募中：把一份心意，變成社區的力量。</p>
+      <p class="topbar__message"><span class="topbar__dot" aria-hidden="true"></span>新項目｜與阿德收容所同行，為等待中的小動物尋找一個家。</p>
       <div class="topbar__right">
-        <a href="contact.html#volunteer">了解詳情 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+        <a href="animal-rights.html">了解小動物權益 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
         <span>《稅務條例》第 88 條認可慈善機構</span>
       </div>
     </div>
@@ -29,26 +31,24 @@
   <header class="site-header">
     <div class="container header__inner">
       <a class="brand" href="index.html" aria-label="香港公共健康協會 — 返回主頁">
-        <img class="brand__mark" src="assets/images/aph-logo.png" alt="香港公共健康協會標誌 — PUBLIC HEALTH HONG KONG" width="345" height="297">
+        <img class="brand__mark brand__mark--latest" src="assets/images/counselling/aph-logo.png" alt="" width="345" height="297">
         <span class="brand__text">
           <span class="brand__name">香港公共健康協會</span>
           <span class="brand__en">The Association of Public Health – Hong Kong</span>
+          <span class="brand__charity">《稅務條例》第 88 條獲豁免繳稅的慈善機構</span>
         </span>
       </a>
 
       <nav class="nav" aria-label="主要導覽">
         <a class="nav__link" data-nav-link href="index.html">主頁</a>
         <a class="nav__link" data-nav-link href="about.html">協會簡介</a>
+        <a class="nav__link" data-nav-link href="counselling-psychologist.html" data-nav-group="counselling">專業心理輔導</a>
         <a class="nav__link" data-nav-link href="support.html">支援計劃</a>
-        <a class="nav__link" data-nav-link href="courses.html">課程與講座</a>
-        <a class="nav__link" data-nav-link href="counselling-psychologist.html">輔導心理學家</a>
+        <a class="nav__link" data-nav-link href="animal-rights.html">小動物權益</a>
         <a class="nav__link" data-nav-link href="prevention.html">疾病與預防</a>
-        <a class="nav__link" data-nav-link href="contact.html">聯絡我們</a>
+        <a class="nav__link nav__link--cta" data-nav-link href="contact.html#volunteer">成為義工</a>
       </nav>
 
-      <div class="header__actions">
-        <a class="btn btn--accent btn--sm" href="contact.html#volunteer">成為義工 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
-      </div>
 
       <button class="menu-toggle" type="button" data-menu-toggle aria-controls="mobile-nav" aria-expanded="false" aria-label="開啟選單">
         <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
@@ -59,7 +59,7 @@
   <div class="mobile-nav" id="mobile-nav" data-mobile-nav aria-hidden="true">
     <div class="mobile-nav__top">
       <a class="brand" href="index.html" aria-label="香港公共健康協會 — 返回主頁">
-        <img class="brand__mark" src="assets/images/aph-logo.png" alt="香港公共健康協會標誌 — PUBLIC HEALTH HONG KONG" width="345" height="297">
+        <img class="brand__mark" src="assets/images/aphk-mark.webp" alt="" width="540" height="360">
         <span class="brand__text">
           <span class="brand__name">香港公共健康協會</span>
           <span class="brand__en">The Association of Public Health – Hong Kong</span>
@@ -70,47 +70,21 @@
       </button>
     </div>
     <nav class="mobile-nav__links" aria-label="流動裝置導覽">
-      <a href="index.html" class="is-active">主頁 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
-      <a href="about.html">協會簡介 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
-      <a href="support.html">支援計劃 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
-      <a href="courses.html">課程與講座 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
-      <a href="counselling-psychologist.html">輔導心理學家 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
-      <a href="prevention.html">疾病與預防 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
-      <a href="contact.html">成為義工與聯絡 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <a href="index.html" data-nav-link>主頁 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <a href="about.html" data-nav-link>協會簡介 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <a href="counselling-psychologist.html" data-nav-link data-nav-group="counselling">專業心理輔導 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <a href="support.html" data-nav-link>支援計劃 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <a href="animal-rights.html" data-nav-link>小動物權益 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <a href="prevention.html" data-nav-link>疾病與預防 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <a href="contact.html#volunteer" data-nav-link>成為義工 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
     </nav>
-    <div class="mobile-nav__actions">
-      <a class="btn btn--accent btn--block" href="contact.html#volunteer">成為義工</a>
-    </div>
     <div class="mobile-nav__contact">
       香港尖沙咀力寶中心 1207 室<br>
-      荔枝角<br>
       <a href="mailto:enquiry@publichealth.org.hk">enquiry@publichealth.org.hk</a>
     </div>
   </div>
 
   <main id="main-content">
-    <section class="section home-news" id="latest-news" aria-labelledby="latest-news-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <div class="section-head__copy">
-            <h2 id="latest-news-title">最新消息</h2>
-          </div>
-        </div>
-
-        <article class="news-card home-news__item" data-reveal>
-          <a class="news-card__media home-news__media" href="https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/314492/%E7%96%AB%E6%83%85%E5%87%BA%E4%B8%96%E5%AC%B0%E5%85%92%E6%BF%95%E7%96%B9%E9%81%8E%E6%95%8F%E7%99%BC%E7%97%85%E7%8E%87%E5%A2%9E46-%E4%B8%AD%E5%A4%A7%E7%A0%94%E7%A9%B6-%E9%81%8E%E5%BA%A6" aria-label="觀看有線新聞報道：中大醫學院：環境過度清潔或增患過敏風險">
-            <img src="assets/images/icable-cu-eczema-hygiene.jpeg" alt="有線新聞報道圖片：嬰兒在浴缸洗澡，畫面標題為「嬰兒濕疹過敏增 過度清潔或致低免疫力」、「中大研究：勿矯枉過正」" width="1600" height="900">
-          </a>
-          <div class="news-card__body">
-            <p class="home-news__source">健康資訊 / 有線新聞</p>
-            <h3><a href="https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/314492/%E7%96%AB%E6%83%85%E5%87%BA%E4%B8%96%E5%AC%B0%E5%85%92%E6%BF%95%E7%96%B9%E9%81%8E%E6%95%8F%E7%99%BC%E7%97%85%E7%8E%87%E5%A2%9E46-%E4%B8%AD%E5%A4%A7%E7%A0%94%E7%A9%B6-%E9%81%8E%E5%BA%A6">中大醫學院：環境過度清潔或增患過敏風險</a></h3>
-            <p>說明：中大醫學院研究發現，過度清潔的環境會阻礙嬰幼兒的腸道微生態健康發展，長遠會增加患上濕疹等過敏症的風險。研究亦發現，疫情期間出生的嬰兒過敏症發病率，比疫情前出生的嬰兒增加46%。</p>
-            <p class="home-news__report">有線新聞報道：<a class="text-link" href="https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/314492/%E7%96%AB%E6%83%85%E5%87%BA%E4%B8%96%E5%AC%B0%E5%85%92%E6%BF%95%E7%96%B9%E9%81%8E%E6%95%8F%E7%99%BC%E7%97%85%E7%8E%87%E5%A2%9E46-%E4%B8%AD%E5%A4%A7%E7%A0%94%E7%A9%B6-%E9%81%8E%E5%BA%A6">閱讀有線新聞報道 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a></p>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero__grid">
         <div class="hero__copy">
@@ -130,7 +104,7 @@
         <div class="hero__visual">
           <div class="hero__stamp"><span>88</span> 認可慈善機構</div>
           <div class="hero__media">
-            <img src="assets/images/hero-care.jpg" alt="醫護人員細心為兒童檢查耳朵，孩子安靜地接受診治" width="1500" height="2308" fetchpriority="high">
+            <img src="assets/images/hero-hk-child.jpg" alt="一名香港小女孩在海灘上笑着玩沙，享受輕鬆的戶外時光" width="1280" height="1600" fetchpriority="high">
           </div>
           <div class="hero__card">
             <div class="hero__card-top">
@@ -145,38 +119,6 @@
       </div>
     </section>
 
-
-    <section class="section home-counselling" id="counselling" aria-labelledby="home-counselling-heading">
-      <div class="container">
-        <div class="counselling-band" data-reveal>
-          <div class="counselling-band__grid home-counselling__grid">
-            <div class="home-counselling__visual">
-              <figure class="counselling-band__portrait home-counselling__portrait">
-                <img src="assets/images/open-door.jpg" alt="拱形窗門，左側玻璃由上至下完整排著 OPEN" width="1200" height="1600" loading="lazy">
-              </figure>
-            </div>
-            <div class="counselling-band__content">
-              <p class="eyebrow eyebrow--light">Counselling Psychology <span class="eyebrow__zh">/ 專業輔導心理學服務</span></p>
-              <h2 id="home-counselling-heading">當情緒太重，讓我們陪你慢慢說。</h2>
-              <p class="counselling-band__intro">現代社會急速發展，都市人的心理健康同樣需要細心呵護。本會聯同註冊社工及輔導心理學家，為受情緒困擾、家庭壓力、青少年成長危機或創傷後遺的市民提供專業、保密的輔導服務。透過個案輔導、心理評估及小組工作，協助大眾重建心靈韌性，走出困境。</p>
-              <p class="counselling-band__intro">輔導心理學家會在安全、保密的環境中，陪伴有需要的人整理情緒、壓力與關係上的困擾。無論是持續的焦慮或低落、家庭衝突、工作或學業壓力、青少年成長上的困難，還是經歷創傷後難以平復的心情，都可以先從一次傾談開始。輔導不是要你立刻好起來，而是讓你被聽見，慢慢看清楚自己的需要，並找到可以繼續走下去的方法。</p>
-              <p class="counselling-band__intro">如果你或你關心的人正需要這樣的陪伴，歡迎與我們聯絡。請電郵 <a href="mailto:enquiry@publichealth.org.hk">enquiry@publichealth.org.hk</a> 預約或查詢輔導服務。輔導內容及個人資料均嚴格保密。</p>
-              <div class="service-pills">
-                <span>個案輔導</span>
-                <span>心理評估</span>
-                <span>小組工作</span>
-                <span>創傷支援</span>
-              </div>
-              <div class="confidential-note">
-                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg>
-                <span>輔導內容及個人資料均嚴格保密。服務由註冊社工及輔導心理學家提供，並按需要進行專業轉介。</span>
-              </div>
-              <a class="btn btn--light" href="mailto:enquiry@publichealth.org.hk?subject=查詢：專業輔導心理學服務">預約或查詢輔導服務 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <section class="impact-strip" aria-label="協會概況">
       <div class="container">
@@ -208,8 +150,8 @@
         <div class="section-head" data-reveal>
           <div class="section-head__copy">
             <p class="eyebrow">Our Core Work</p>
-            <h2 id="focus-title">從一碗熱飯，到一場改變生命的運動。</h2>
-            <p>我們把資源放在最貼近生活的地方：孩子的書包、病人的藥袋、長者的餐桌，以及每一個需要被聽見的心靈。</p>
+            <h2 id="focus-title">由一個孩子的書包，到一個家庭的轉機。</h2>
+            <p>我們把資源放在最貼近生活的地方：孩子的學費與運動機會、病友的醫療與藥物開支、長者與基層家庭的陪伴、青少年的訓練與輔導，以及每一顆需要被聽見的心。透過專業評估、跨界別協作與持續跟進，讓支援不止於一刻，而是陪一個家庭重新站穩。</p>
           </div>
           <a class="text-link" href="support.html">探索全部支援計劃 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
         </div>
@@ -260,6 +202,60 @@
       </div>
     </section>
 
+    <section class="section home-counselling" id="counselling" aria-labelledby="home-counselling-heading">
+      <div class="container">
+        <div class="counselling-band" data-reveal>
+          <div class="counselling-band__grid home-counselling__grid">
+            <div class="home-counselling__visual">
+              <figure class="counselling-band__portrait home-counselling__portrait">
+                <img src="assets/images/open-door.jpg" alt="拱形窗門，左側玻璃由上至下完整排著 OPEN" width="1200" height="1600" loading="lazy">
+              </figure>
+            </div>
+            <div class="counselling-band__content">
+              <p class="eyebrow eyebrow--light">Counselling Psychology <span class="eyebrow__zh">/ 專業輔導心理學服務</span></p>
+              <h2 id="home-counselling-heading">當情緒太重，讓我們陪你慢慢說。</h2>
+              <p class="counselling-band__intro">現代社會急速發展，都市人的心理健康同樣需要細心呵護。本會聯同註冊社工及輔導心理學家，為受情緒困擾、家庭壓力、青少年成長危機或創傷後遺的市民提供專業、保密的輔導服務。透過個案輔導、心理評估及小組工作，協助大眾重建心靈韌性，走出困境。</p>
+              <p class="counselling-band__intro">輔導心理學家會在安全、保密的環境中，陪伴有需要的人整理情緒、壓力與關係上的困擾。無論是持續的焦慮或低落、家庭衝突、工作或學業壓力、青少年成長上的困難，還是經歷創傷後難以平復的心情，都可以先從一次傾談開始。輔導不是要你立刻好起來，而是讓你被聽見，慢慢看清楚自己的需要，並找到可以繼續走下去的方法。</p>
+              <p class="counselling-band__intro">如果你或你關心的人正需要這樣的陪伴，歡迎與我們聯絡。請電郵 <a href="mailto:enquiry@publichealth.org.hk">enquiry@publichealth.org.hk</a> 預約或查詢輔導服務。輔導內容及個人資料均嚴格保密。</p>
+              <div class="service-pills">
+                <span>個案輔導</span>
+                <span>心理評估</span>
+                <span>小組工作</span>
+                <span>創傷支援</span>
+              </div>
+              <div class="confidential-note">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg>
+                <span>輔導內容及個人資料均嚴格保密。服務由註冊社工及輔導心理學家提供，並按需要進行專業轉介。</span>
+              </div>
+              <a class="btn btn--light" href="mailto:enquiry@publichealth.org.hk?subject=查詢：專業輔導心理學服務">預約或查詢輔導服務 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section animal-spotlight" aria-labelledby="animal-spotlight-title">
+      <div class="container">
+        <div class="animal-spotlight__panel" data-reveal>
+          <figure class="animal-spotlight__media">
+            <img src="assets/images/animal-dog.jpg" alt="一隻金毛尋回犬坐在門前，嘴裏輕輕叼着一朵花" width="1120" height="1400" loading="lazy">
+            <figcaption><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg>毛孩同行計劃 · 小動物權益</figcaption>
+          </figure>
+          <div class="animal-spotlight__copy">
+            <p class="eyebrow">One Health / 小動物權益</p>
+            <h2 id="animal-spotlight-title">健康，<br>也包括牠們。</h2>
+            <p class="animal-spotlight__quote">有些小動物，只是在等一個願意停下來的你。</p>
+            <p>協會與專門幫助小動物的阿德收容所走在一起，希望讓等待領養、等待醫療、等待一個家的毛孩，多一個被看見的機會。</p>
+            <p>不必一次做很多。領養、助養醫療費、做義工，甚至只是把故事分享出去，都可以是改變的開始。</p>
+            <div class="animal-spotlight__actions">
+              <a class="btn btn--primary" href="animal-rights.html">認識小動物權益 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
+              <a class="text-link" href="https://www.instagram.com/ahtakcarecenter/" target="_blank" rel="noopener">追蹤阿德收容所 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section-sm" aria-labelledby="story-title">
       <div class="container">
         <div class="story" data-reveal>
@@ -287,7 +283,9 @@
       </div>
     </section>
 
-    <section class="section section--mist" aria-labelledby="news-title">
+
+
+    <section class="section section--mist" id="latest-updates" aria-labelledby="news-title">
       <div class="container">
         <div class="section-head" data-reveal>
           <div class="section-head__copy">
@@ -314,12 +312,12 @@
 
           <article class="news-card news-card--stacked" data-reveal data-reveal-delay="1">
             <div class="news-card__media">
-              <img src="assets/images/taekwondo-kids.jpg" alt="穿着跆拳道服的兒童在戶外認真練習" width="1200" height="960" loading="lazy">
+              <img src="assets/images/taekwondo-hk-kids.jpg" alt="香港兒童在道場練習跆拳道，教練在旁持靶指導" width="720" height="540" loading="lazy">
               <span class="news-card__badge">課程招生</span>
             </div>
             <div class="news-card__body">
               <div class="news-card__meta"><span>2026.11.05</span><span>社區運動</span></div>
-              <h3>跆拳道普及課程：九區同步招生。</h3>
+              <h3>跆拳道普及課程：現正招生，一起做運動</h3>
               <p>全港九個社區據點現正接受報名，讓孩子在專業指導下建立紀律、自信與團隊精神。基層家庭學員可申請訓練費用減免。</p>
               <a class="text-link" href="courses.html#taekwondo">查看課程地點 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
             </div>
@@ -362,18 +360,21 @@
           <h3>認識我們</h3>
           <nav class="footer__links" aria-label="認識我們">
             <a href="about.html">協會簡介</a>
+            <a href="counselling-psychologist.html">專業心理輔導</a>
             <a href="about.html#team">核心團隊</a>
             <a href="about.html#governance">慈善資質</a>
-            <a href="support.html">支援計劃</a>
           </nav>
         </div>
 
         <div class="footer__col">
           <h3>參與其中</h3>
           <nav class="footer__links" aria-label="參與其中">
+            <a href="support.html">支援計劃</a>
+            <a href="animal-rights.html">小動物權益</a>
             <a href="courses.html">課程與講座</a>
             <a href="prevention.html">疾病與預防</a>
             <a href="contact.html#volunteer">成為義工</a>
+            <a href="contact.html">聯絡我們</a>
           </nav>
         </div>
 
@@ -382,7 +383,7 @@
           <div class="footer__contact">
             <div class="footer__contact-row">
               <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#map-pin"></use></svg>
-              <span>香港尖沙咀力寶中心 1207 室<br>荔枝角</span>
+              <span>香港尖沙咀力寶中心 1207 室</span>
             </div>
             <div class="footer__contact-row">
               <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"></use></svg>
