@@ -1,0 +1,790 @@
+/* ==========================================================================
+   APH 2026 charity refresh — warmth, care and the 小動物權益 chapter
+   Loaded after redesign.css; focused on the animal-rights experience while
+   adding a few site-wide refinements.
+   ========================================================================== */
+
+:root {
+  --gold: #c69a5c;
+  --rose: #e8a18c;
+  --rose-soft: #f8e7de;
+  --cream: #fbf5e9;
+  --paper-warm: #fffdf8;
+}
+
+/* Site-wide refinements ---------------------------------------------------- */
+
+.nav {
+  gap: 15px;
+}
+
+.nav__link {
+  white-space: nowrap;
+}
+
+.topbar a {
+  text-decoration: underline;
+  text-decoration-color: rgba(247, 226, 207, 0.32);
+  text-underline-offset: 3px;
+}
+
+.topbar a:hover {
+  text-decoration-color: currentColor;
+}
+
+.section--sand {
+  background-color: #f7f0e3;
+}
+
+.animal-spotlight__panel {
+  border-radius: 32px;
+}
+
+.animal-spotlight__copy h2 {
+  text-wrap: balance;
+}
+
+/* Animal friends ----------------------------------------------------------- */
+
+.animal-friends {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(520px 420px at 92% 3%, rgba(221, 122, 86, 0.1), transparent 68%),
+    radial-gradient(420px 360px at 2% 96%, rgba(132, 183, 157, 0.12), transparent 70%),
+    linear-gradient(180deg, var(--paper-warm) 0%, #fbf5e9 100%);
+}
+
+.animal-friends::before {
+  content: "";
+  position: absolute;
+  top: -190px;
+  right: -110px;
+  width: 430px;
+  height: 430px;
+  border: 1px solid rgba(18, 58, 50, 0.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.animal-friends__head {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  align-items: end;
+  gap: clamp(30px, 5vw, 72px);
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+
+.animal-friends__head h2 {
+  margin-top: 12px;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 3.4vw, 3.35rem);
+  line-height: 1.22;
+}
+
+.animal-friends__head > p {
+  max-width: 420px;
+  justify-self: end;
+  padding-bottom: 4px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.95;
+}
+
+.animal-friends__grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.pet-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(18, 58, 50, 0.1);
+  border-radius: 26px;
+  background: var(--paper-warm);
+  box-shadow: 0 12px 34px rgba(18, 49, 40, 0.06);
+  transition:
+    transform 0.4s var(--ease),
+    box-shadow 0.4s var(--ease),
+    border-color 0.3s ease;
+}
+
+.pet-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(184, 86, 56, 0.26);
+  box-shadow: 0 26px 58px rgba(18, 49, 40, 0.14);
+}
+
+.pet-card__media {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 1 / 1.02;
+  background: #e9dfd0;
+}
+
+.pet-card__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 56%, rgba(15, 39, 33, 0.18));
+  pointer-events: none;
+}
+
+.pet-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.1s var(--ease);
+}
+
+.pet-card--kitten .pet-card__media img {
+  object-position: 50% 44%;
+}
+
+.pet-card--puppy .pet-card__media img {
+  object-position: 50% 46%;
+}
+
+.pet-card--dog .pet-card__media img {
+  object-position: 50% 38%;
+}
+
+.pet-card:hover .pet-card__media img {
+  transform: scale(1.045);
+}
+
+.pet-card__badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  border: 1px solid rgba(255, 253, 248, 0.6);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.9);
+  box-shadow: 0 8px 20px rgba(18, 49, 40, 0.1);
+  color: var(--navy-950);
+  font-size: 0.67rem;
+  font-weight: 700;
+  line-height: 1.2;
+  backdrop-filter: blur(8px);
+}
+
+.pet-card__badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--coral);
+}
+
+.pet-card--kitten .pet-card__badge::before {
+  background: var(--rose);
+}
+
+.pet-card--puppy .pet-card__badge::before {
+  background: var(--gold);
+}
+
+.pet-card--dog .pet-card__badge::before {
+  background: var(--teal);
+}
+
+.pet-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 23px 25px 27px;
+}
+
+.pet-card__meta {
+  color: var(--coral-deep);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+}
+
+.pet-card h3 {
+  margin-top: 6px;
+  color: var(--navy-950);
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.4vw, 2rem);
+  line-height: 1.15;
+}
+
+.pet-card h3 + p {
+  margin-top: 11px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.88;
+}
+
+.pet-card .text-link {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+.animal-friends__note {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 9px;
+  max-width: 900px;
+  margin: 28px auto 0;
+  color: var(--muted-light);
+  font-size: 0.72rem;
+  line-height: 1.75;
+  text-align: center;
+}
+
+.animal-friends__note svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+  margin-top: 2px;
+  color: var(--coral);
+}
+
+/* Four ways to help ------------------------------------------------------- */
+
+.animal-ways__grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.animal-ways__grid--four .animal-way-card {
+  padding: 27px 23px 25px;
+}
+
+.animal-ways__grid--four .animal-way-card h3 {
+  font-size: clamp(1.16rem, 1.45vw, 1.32rem);
+  line-height: 1.45;
+}
+
+.animal-ways__grid--four .animal-way-card p {
+  font-size: 0.81rem;
+  line-height: 1.83;
+}
+
+.animal-ways__grid--four .animal-way-card__icon {
+  width: 47px;
+  height: 47px;
+  border-radius: 14px;
+}
+
+.animal-ways__grid--four .animal-way-card__label {
+  margin-top: 24px;
+}
+
+.animal-ways__grid--four .animal-way-card:nth-child(4) .animal-way-card__icon {
+  background: #f3ebdc;
+  color: #8d6539;
+}
+
+.animal-way-card--fund {
+  border-color: transparent;
+  background:
+    radial-gradient(240px 220px at 105% -10%, rgba(239, 189, 152, 0.26), transparent 66%),
+    linear-gradient(155deg, #18473a 0%, #0b2e28 100%);
+  box-shadow: 0 18px 42px rgba(12, 47, 41, 0.18);
+}
+
+.animal-way-card--fund::after {
+  top: auto;
+  right: -60px;
+  bottom: -90px;
+  width: 220px;
+  height: 220px;
+  background: rgba(239, 189, 152, 0.08);
+}
+
+.animal-way-card--fund:hover {
+  border-color: rgba(239, 189, 152, 0.2);
+  box-shadow: 0 28px 62px rgba(12, 47, 41, 0.28);
+}
+
+.animal-way-card--fund .animal-way-card__icon {
+  background: rgba(239, 189, 152, 0.14);
+  color: #f0bea0;
+}
+
+.animal-way-card--fund .animal-way-card__num {
+  color: rgba(255, 253, 248, 0.28);
+}
+
+.animal-way-card--fund .animal-way-card__label {
+  color: var(--apricot);
+}
+
+.animal-way-card--fund h3 {
+  color: var(--paper-warm);
+}
+
+.animal-way-card--fund p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.animal-way-card--fund .text-link {
+  border-color: rgba(255, 253, 248, 0.34);
+  color: var(--paper-warm);
+}
+
+.animal-way-card--fund .text-link:hover {
+  border-color: var(--apricot);
+  color: var(--apricot);
+}
+
+/* Medical fund band ------------------------------------------------------- */
+
+.animal-medical {
+  padding: clamp(20px, 3vw, 34px) 0 clamp(42px, 5vw, 64px);
+  background: var(--paper-warm);
+}
+
+.medical-band {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(22px, 3vw, 38px);
+  overflow: hidden;
+  padding: clamp(28px, 4vw, 44px) clamp(24px, 4vw, 46px);
+  border-radius: 28px;
+  background:
+    radial-gradient(420px 300px at 96% 0%, rgba(239, 189, 152, 0.24), transparent 68%),
+    linear-gradient(125deg, #164237 0%, #0c2f29 100%);
+  box-shadow: 0 24px 58px rgba(12, 47, 41, 0.2);
+}
+
+.medical-band::before {
+  content: "";
+  position: absolute;
+  right: -90px;
+  bottom: -150px;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(255, 253, 248, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.medical-band__mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border: 1px solid rgba(239, 189, 152, 0.3);
+  border-radius: 50%;
+  background: rgba(239, 189, 152, 0.12);
+  color: var(--apricot);
+}
+
+.medical-band__mark svg {
+  width: 32px;
+  height: 32px;
+}
+
+.medical-band__copy,
+.medical-band__aside {
+  position: relative;
+  z-index: 1;
+}
+
+.medical-band__copy h2 {
+  margin-top: 11px;
+  color: var(--paper-warm);
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.5vw, 2.45rem);
+  line-height: 1.35;
+}
+
+.medical-band__aside > p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.8rem;
+  line-height: 1.85;
+}
+
+.medical-band__aside .btn {
+  margin-top: 16px;
+}
+
+.medical-band__micro {
+  margin-top: 12px !important;
+  color: rgba(255, 255, 255, 0.44) !important;
+  font-size: 0.64rem !important;
+  line-height: 1.65 !important;
+}
+
+/* Responsive -------------------------------------------------------------- */
+
+@media (max-width: 1180px) {
+  .nav {
+    gap: 11px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .animal-friends__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 760px;
+    margin-inline: auto;
+  }
+
+  .animal-ways__grid--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .medical-band {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .medical-band__aside {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 900px) {
+  .animal-friends__head {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .animal-friends__head > p {
+    justify-self: start;
+    max-width: 620px;
+    padding-bottom: 0;
+  }
+
+  .animal-ways__grid.animal-ways__grid--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .animal-friends__grid {
+    grid-template-columns: 1fr;
+    max-width: 540px;
+  }
+
+  .animal-ways__grid.animal-ways__grid--four {
+    grid-template-columns: 1fr;
+  }
+
+  .medical-band {
+    grid-template-columns: 1fr;
+    border-radius: 22px;
+  }
+
+  .medical-band__aside {
+    grid-column: auto;
+  }
+
+  .medical-band__mark {
+    width: 58px;
+    height: 58px;
+  }
+
+  .medical-band__mark svg {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (max-width: 640px) {
+  .pet-card__body {
+    padding: 21px 21px 24px;
+  }
+
+  .animal-friends__note {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .animal-ways__grid--four .animal-way-card {
+    padding: 26px 23px 25px;
+  }
+}
+
+/* Mobile layout repairs ---------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .hero__grid,
+  .page-hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero__copy,
+  .page-hero__copy {
+    min-width: 0;
+  }
+
+  .hero__visual {
+    padding: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 42px;
+    padding-bottom: 62px;
+  }
+
+  .hero__grid {
+    gap: 34px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.25rem, 10.7vw, 3.15rem);
+    line-height: 1.18;
+    letter-spacing: -0.03em;
+  }
+
+  .hero__kicker {
+    margin-bottom: 18px;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+  }
+
+  .hero__sub {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    line-height: 1.85;
+  }
+
+  .hero__actions {
+    margin-top: 26px;
+  }
+
+  .hero__media {
+    aspect-ratio: 4 / 4.25;
+  }
+
+  .page-hero__copy h1 {
+    font-size: clamp(2.2rem, 9.8vw, 3.15rem);
+  }
+}
+
+.btn--ghost-light {
+  background: transparent;
+}
+
+/* Header charity seal ------------------------------------------------------ */
+
+.brand__charity {
+  color: var(--coral-deep);
+  font-family: var(--font-sans);
+  font-size: 0.57rem;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .brand__charity {
+    font-size: 0.52rem;
+    letter-spacing: 0;
+  }
+}
+
+/* Latest organisation logo (from the counselling page) ---------------------- */
+
+.brand__mark--latest {
+  width: 82px;
+}
+
+@media (max-width: 900px) {
+  .brand__mark--latest {
+    width: 68px;
+  }
+}
+
+@media (max-width: 640px) {
+  .brand__mark--latest {
+    width: 58px;
+  }
+}
+
+@media (max-width: 390px) {
+  .brand__mark--latest {
+    width: 52px;
+  }
+}
+
+/* Primary navigation CTA -------------------------------------------------- */
+
+.nav__link--cta {
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: var(--coral);
+  color: #2f1a10;
+  box-shadow: 0 10px 20px rgba(192, 95, 57, 0.18);
+}
+
+.nav__link--cta::after {
+  display: none;
+}
+
+.nav__link--cta:hover,
+.nav__link--cta.is-active {
+  background: #e6916c;
+  color: #2f1a10;
+}
+
+/* Animal rights: prominent Instagram latest-updates card ----------------- */
+
+.animal-insta-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 570px;
+  margin-top: 22px;
+  padding: 15px 17px;
+  border: 1px solid rgba(184, 86, 56, 0.2);
+  border-radius: 19px;
+  background:
+    radial-gradient(220px 160px at 100% 0%, rgba(239, 189, 152, 0.22), transparent 72%),
+    rgba(255, 253, 248, 0.82);
+  box-shadow: 0 12px 28px rgba(56, 43, 28, 0.06);
+  transition:
+    transform 0.3s var(--ease),
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.3s var(--ease);
+}
+
+.animal-insta-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(184, 86, 56, 0.38);
+  background-color: var(--paper);
+  box-shadow: 0 18px 36px rgba(56, 43, 28, 0.1);
+}
+
+.animal-insta-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--apricot), var(--coral));
+  color: #3c2015;
+}
+
+.animal-insta-card__icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.animal-insta-card__copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.animal-insta-card__kicker {
+  color: var(--coral-deep);
+  font-family: var(--font-latin);
+  font-size: 0.57rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.animal-insta-card strong {
+  color: var(--navy-950);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.25;
+}
+
+.animal-insta-card__copy > span:last-child {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.7;
+}
+
+.animal-insta-card__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  margin-left: auto;
+  border-radius: 50%;
+  background: var(--coral);
+  color: #2f1a10;
+  transition: transform 0.25s var(--ease), background-color 0.25s ease;
+}
+
+.animal-insta-card__arrow svg {
+  width: 16px;
+  height: 16px;
+}
+
+.animal-insta-card:hover .animal-insta-card__arrow {
+  transform: translate(2px, -2px);
+  background: #e6916c;
+}
+
+@media (max-width: 640px) {
+  .animal-insta-card {
+    align-items: flex-start;
+    gap: 11px;
+    padding: 14px;
+  }
+
+  .animal-insta-card__icon {
+    width: 37px;
+    height: 37px;
+  }
+
+  .animal-insta-card__copy > span:last-child {
+    font-size: 0.69rem;
+  }
+
+  .animal-insta-card__arrow {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* Brand text stack: keep the three lines on one left edge --------------- */
+
+.brand__text {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.brand__name,
+.brand__en,
+.brand__charity {
+  display: block;
+  margin-left: 0;
+  padding-left: 0;
+  text-align: left;
+  text-indent: 0;
+  align-self: flex-start;
+}

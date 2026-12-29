@@ -6,9 +6,7 @@ The photographs below are used under the [Unsplash License](https://unsplash.com
 
 | File | Source |
 | --- | --- |
-| `assets/images/hero-care.jpg` | [Unsplash photo 1632054226038](https://images.unsplash.com/photo-1632054226038-ed6997bfce1f) |
 | `assets/images/education.jpg` | [Unsplash photo 1509062522246](https://images.unsplash.com/photo-1509062522246-3755977927d7) |
-| `assets/images/taekwondo-kids.jpg` | [Unsplash photo 1583668023935](https://images.unsplash.com/photo-1583668023935-b79e1c1af0a2) |
 | `assets/images/taekwondo-action.jpg` | [Unsplash photo 1529630218527](https://images.unsplash.com/photo-1529630218527-7df22fc2d4ee) |
 | `assets/images/startup.jpg` | [Unsplash photo 1531545514256](https://images.unsplash.com/photo-1531545514256-b1400bc00f31) |
 | `assets/images/medical-aid.jpg` | [Unsplash photo 1576091160550](https://images.unsplash.com/photo-1576091160550-2173dba999ef) |
@@ -24,6 +22,8 @@ The photographs below are used under the [Unsplash License](https://unsplash.com
 
 `assets/images/elderly-care.jpg` is a photo by Clarence Chan on [Pexels](https://www.pexels.com/photo/elderly-man-exercising-in-hong-kong-outdoor-park-38875488/), under the [Pexels License](https://www.pexels.com/license/).
 
+`assets/images/hero-hk-child.jpg` is a photograph by Ian Taylor on [Pexels](https://www.pexels.com/photo/36383535/), under the [Pexels License](https://www.pexels.com/license/). It shows a child playing on a beach in Hong Kong and was cropped to a portrait ratio for the homepage.
+
 `assets/images/volunteer-group.jpg` is ["Yi O Joeng Ma"](https://commons.wikimedia.org/wiki/File:Yi_O_Joeng_Ma.jpg) by C.T. Chu, via Wikimedia Commons, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). The file is unmodified.
 
 `assets/images/vaccine.jpg` is ["People queue outside Yuen Wo Road Sports Centre"](https://commons.wikimedia.org/wiki/File:People_queue_outside_Yuen_Wo_Road_Sports_Centre_20210226.jpg) by Wpcpey, via Wikimedia Commons, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). The file is unmodified.
@@ -35,6 +35,8 @@ The photographs below are used under the [Unsplash License](https://unsplash.com
 ## Supplied photographs
 
 `assets/images/taekwondo-class-stretching.jpg` was supplied for the taekwondo introduction on `courses.html`. It shows a class stretching in 精英跆拳道會 doboks.
+
+`assets/images/taekwondo-hk-kids.jpg` and `assets/images/taekwondo-hk-class.jpg` were selected from the Hong Kong Elite Taekwondo project photographs for the community taekwondo section. They show Hong Kong children and coaches training in 精英跆拳道會 uniforms. They replace a stock photograph that did not depict the local programme.
 
 `assets/images/open-door.jpg` was supplied for the counselling psychology section on `courses.html`. It shows an arched window-door with the letters OPEN stacked on the left pane.
 
@@ -53,3 +55,14 @@ The site uses the reader’s system CJK sans-serif stack (PingFang HK / Noto San
 ## Activity photographs
 
 `assets/images/theme-park-family-activity.jpg` is ["HK 海洋公園 Ocean Park fish fountain n children April 2017 IX1 (2)"](https://commons.wikimedia.org/wiki/File:HK_%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92_Ocean_Park_fish_fountain_n_children_April_2017_IX1_(2).jpg) by SUZHBSCOA, via Wikimedia Commons, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). The file is unmodified. It shows children at a fountain in Ocean Park, Hong Kong, in April 2017, and is used as an illustration for the draft activity on `support.html`.
+
+## Animal welfare photographs
+
+The following animal photographs are illustrative and used under the [Unsplash License](https://unsplash.com/license). They do not depict animals at 阿德收容所, the Association of Public Health – Hong Kong, its staff or volunteers.
+
+| File | Source |
+| --- | --- |
+| `assets/images/animal-cat.jpg` | Unsplash — black-and-white cat portrait |
+| `assets/images/animal-dog.jpg` | Unsplash — golden retriever carrying a flower |
+| `assets/images/animal-puppy.jpg` | Unsplash — black-and-white puppy held in a hand |
+| `assets/images/animal-kitten.jpg` | [Unsplash photo 1592194996308](https://images.unsplash.com/photo-1592194996308-7b43878e84a6) — light-coloured kitten raising a paw |
