@@ -58,7 +58,7 @@ The site uses the reader’s system CJK sans-serif stack (PingFang HK / Noto San
 
 ## Animal welfare photographs
 
-The following animal photographs are illustrative and used under the [Unsplash License](https://unsplash.com/license). They do not depict animals at 阿德收容所, the Association of Public Health – Hong Kong, its staff or volunteers.
+The following animal photographs are illustrative and used under the [Unsplash License](https://unsplash.com/license). They do not depict animals at 阿德託兒所, the Association of Public Health – Hong Kong, its staff or volunteers.
 
 | File | Source |
 | --- | --- |
